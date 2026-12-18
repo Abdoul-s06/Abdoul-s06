@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Abdoul 👋
 
-<!--
-**Abdoul-s06/Abdoul-s06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year Computer Science (Co-op) student at **Ontario Tech University**.
+I like building practical tools, from full-stack web apps to desktop apps and data analysis.
 
-Here are some ideas to get you started:
+🔍 Looking for a **Summer 2027 co-op/internship** in software development, QA, data or IT (Durham/GTA, hybrid or remote)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech
+**Languages:** Python · Java · JavaScript · SQL · C++ · HTML/CSS  
+**Libraries:** pandas · NumPy · Matplotlib · Seaborn · PyQt6  
+**Tools:** Git · Linux · VS Code · IntelliJ · Jupyter · SQLite
+
+## 📌 Projects
+- **[QuestLog](https://github.com/SayonKiruba/QuestLog)**: full-stack video game tracking and discovery web app, built with a team of 5+, using the IGDB API for real-time search
+- **[CashFlow](https://github.com/Abdoul-s06/CashFlow)**: desktop expense tracker built with Python, PyQt6 and SQLite
+- **[Student Lifestyle EDA](https://github.com/Abdoul-s06/student-lifestyle-eda)**: how sleep, study time and stress relate to GPA (pandas, seaborn)
+
+## 📫 Find me
+[Portfolio](https://abdoulsalma.ca) · [LinkedIn](https://www.linkedin.com/in/abdoul-salma/) · abdoulrahmansalma2006@gmail.com
